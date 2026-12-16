@@ -53,4 +53,4 @@ last_updated: 2026-09-03
 
 ---
 
-*项目元数据: [`../../docs/project-registry.yaml`](../../docs/project-registry.yaml)*
+*项目元数据: [`../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/docs/project-registry.yaml)*
