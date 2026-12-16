@@ -131,3 +131,6 @@ ignore_errors = true
 dev = [
     "pytest-asyncio>=1.4.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/starlink-awaken/omostation-bus-foundation"
