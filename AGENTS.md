@@ -2,7 +2,7 @@
 type: ssot
 owner: governance-team
 last_updated: 2026-09-03
-last-reviewed: 2026-09-18
+last-reviewed: 2026-12-23
 
 lifecycle: entry
 status: active
@@ -46,6 +46,7 @@ uv run ruff check "src/"
 
 - 保持对 agora.bus 的依赖方向清晰：通用包不反向依赖 agora。
 - 测试数量和版本历史不要写成 README 快照。
+- `uv.lock` 已入库跟踪（勿加入 `.gitignore`）；依赖更新与 GitHub Actions 由 Dependabot 周更。
 
 ## Verification
 
