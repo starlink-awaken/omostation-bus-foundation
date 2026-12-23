@@ -70,7 +70,7 @@ class WebSocketServerHandleV2:
         # Check for compression support
         if self._version >= 2:
             try:
-                from websockets.extensions.permessage_deflate import ServerPerMessageDeflateFactory  # type: ignore[import-not-found]  # noqa: I001
+                from websockets.extensions.permessage_deflate import ServerPerMessageDeflateFactory  # type: ignore[import-not-found]
 
                 self._backend._compression = ServerPerMessageDeflateFactory(
                     server_no_context_takeover=True,
